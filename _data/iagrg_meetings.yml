@@ -7,7 +7,19 @@
       website_url: "https://iagrg2027sac.com/"
       talks_url: "https://example.com/iagrg34/talks"
       soc_chair: "Sayan Kar (IIT Kgp)"
-      soc_members: []
+      soc_members: 
+        - "Srijit Bhattacharjee (IIIT Allahabad)"
+        - "Suratna Das (Ashoka University)"
+        - "Koushik Dutta (IISER Kolkata)"
+        - "Nishikanta Khandai (NISER Bhubaneswar)"
+        - "Shasvath Kapadia (IUCAA Pune)"
+        - "Prayush Kumar (ICTS Bengaluru)"
+        - "Suman Majumdar (IIT Indore)"
+        - "Ramadevi P (IIT Bombay)"
+        - "P K Sahoo (BITS Hyderabad)" 
+        - "Saurabh Singh (RRI Bengaluru)"
+        - "Suprit Singh (IIT Delhi)"
+        - "Firoza Sutaria (IIA Bengaluru)"  
 
     - number: 33
       date: "Jan 2025"
